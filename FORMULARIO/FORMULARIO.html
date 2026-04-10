@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Premium</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-card {
+            background: linear-gradient(145deg, #2c2c2c, #444);
+            border: 1px solid #ffd700;
+            border-radius: 15px;
+            padding: 30px;
+            width: 350px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            color: #fff;
+        }
+
+        .form-card h1 {
+            text-align: center;
+            color: #ffd700;
+            margin-bottom: 20px;
+        }
+
+        .form-card h2 {
+            font-size: 18px;
+            border-left: 4px solid #c0c0c0;
+            padding-left: 10px;
+            color: #ddd;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+            background: #e6e6e6;
+        }
+
+        input:focus, select:focus {
+            border: 1px solid #ffd700;
+            box-shadow: 0 0 5px #ffd700;
+        }
+
+        .radio-group {
+            margin-top: 8px;
+        }
+
+        .radio-group input {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .botones {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .btn {
+            width: 48%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .enviar {
+            background: linear-gradient(to right, #ffd700, #c0c0c0);
+            color: black;
+        }
+
+        .reset {
+            background: #777;
+            color: white;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+            transform: scale(1.03);
+            transition: 0.2s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-card">
+        <h1>FORMULARIO</h1>
+
+        <form>
+            <h2>Datos Personales</h2>
+
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre">
+
+            <label>Apellidos</label>
+            <input type="text" placeholder="Tus apellidos">
+
+            <label>Año de nacimiento</label>
+            <input type="number" min="1950" max="2026">
+
+            <label>Sexo</label>
+            <div class="radio-group">
+                <input type="radio" name="sexo"> Hombre
+                <input type="radio" name="sexo"> Mujer
+            </div>
+
+            <label>Barrio</label>
+            <select>
+                <option>Aranjuez</option>
+                <option>Manrique</option>
+                <option>Santo Domingo</option>
+                <option>Laureles</option>
+                <option>Robledo</option>
+            </select>
+
+            <label>Edad</label>
+            <input type="number">
+
+            <div class="botones">
+                <button class="btn enviar">Enviar</button>
+                <button type="reset" class="btn reset">Limpiar</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
